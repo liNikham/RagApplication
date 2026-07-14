@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Python caching and bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local configuration / secrets
+.env
+
+# Database directories (ChromaDB)
+chroma_db/
+
+# OS files
+.DS_Store
+Thumbs.db
